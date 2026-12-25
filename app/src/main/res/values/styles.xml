@@ -1,0 +1,8 @@
+<resources>
+    <style name="App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/prune</item>
+        <item name="android:statusBarColor">@color/prune</item>
+        <item name="android:navigationBarColor">@color/prune</item>
+    </style>
+    <color name="prune">#2A0F25</color>
+</resources>
